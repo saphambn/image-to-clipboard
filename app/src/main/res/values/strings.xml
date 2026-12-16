@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Copy ảnh</string>
+    <string name="share_label">Copy ảnh</string>
+    <string name="toast_copied">Đã copy ảnh</string>
+    <string name="toast_failed">Không copy được ảnh</string>
+</resources>
